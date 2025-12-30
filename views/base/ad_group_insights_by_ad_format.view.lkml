@@ -1,5 +1,5 @@
 view: ad_group_insights_by_ad_format {
-  sql_table_name: `@{GCP_PROJECT_ID}.@{REPORTING_DATASET}.AdGroupInsightsByAdFormat` ;;
+  sql_table_name: `bigquery-expertise.CORTEX_DV360_REPORTING.AdGroupInsightsByAdFormat` ;;
 
   dimension: advertiser {
     type: string

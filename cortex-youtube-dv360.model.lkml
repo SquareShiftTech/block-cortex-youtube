@@ -1,4 +1,4 @@
-connection: "@{CONNECTION_NAME}"
+connection: "block-cortex-youtube"
 
 include: "/explores/**/*.explore"
 include: "/dashboards/*.dashboard.lookml"

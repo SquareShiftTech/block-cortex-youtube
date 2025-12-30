@@ -1,5 +1,5 @@
 view: line_item_insights {
-  sql_table_name: `@{GCP_PROJECT_ID}.@{REPORTING_DATASET}.LineItemInsights` ;;
+  sql_table_name: `bigquery-expertise.CORTEX_DV360_REPORTING.LineItemInsights` ;;
 
    dimension: advertiser {
     type: string

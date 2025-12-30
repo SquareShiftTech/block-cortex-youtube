@@ -1,5 +1,5 @@
 view: ad_group_insights_by_age_gender {
-  sql_table_name: `@{GCP_PROJECT_ID}.@{REPORTING_DATASET}.AdGroupInsightsByAgeGender` ;;
+  sql_table_name: `bigquery-expertise.CORTEX_DV360_REPORTING.AdGroupInsightsByAgeGender` ;;
 
   dimension: advertiser {
     type: string
